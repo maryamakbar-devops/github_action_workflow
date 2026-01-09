@@ -3,11 +3,11 @@ name : Maryam Akbar
 on:
    push:
      branches: [ main ]
- jobs:
+jobs:
    demo:
      runs-on: ubuntu-latest
 
      steps:
-         name: Greetings
+       - name: Greetings
          run: echo "hello"
      
